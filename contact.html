@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | My Digital Resume</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#263445;line-height:1.6}
+header{background:#26384f;padding:20px 5%;color:white}
+.header-inner{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:bold;letter-spacing:1.3px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:9px 12px;border-radius:6px}
+nav a:hover,nav a.active{background:#526b86}
+main{max-width:900px;margin:42px auto;padding:0 20px;min-height:65vh}
+.card{background:white;padding:34px;border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+h1,h2,h3{color:#26384f}
+h1{font-size:2.4rem;margin:6px 0 14px}
+p{color:#5e6c7b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:20px}
+.tile{background:#f0f3f6;padding:18px;border-radius:10px}
+.tag{display:inline-block;background:#e9eef3;padding:7px 12px;margin:5px;border-radius:18px;color:#26384f}
+footer{text-align:center;padding:22px;color:#6c7885;font-size:.9rem}
+.button{display:inline-block;background:#26384f;color:white;text-decoration:none;padding:10px 16px;border-radius:7px}
+.profile{width:170px;height:170px;object-fit:cover;border-radius:50%;border:5px solid #e9eef3}
+@media(max-width:600px){main{margin:25px auto}.card{padding:23px}nav a{padding:8px;font-size:.9rem}h1{font-size:2rem}}
+</style>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+</head>
+    
+<body>
+<header><div class="header-inner">
+<div class="brand">MY DIGITAL RESUME</div>
+<nav aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="education.html" class="">Education</a><a href="skills.html" class="">Skills</a><a href="projects.html" class="">Projects</a><a href="contact.html" class="active">Contact</a></nav>
+</div></header>
+<main><section class="card">
+<p style="color:#9a7954;font-weight:bold;letter-spacing:2px">GET IN TOUCH</p>
+<h1>Contact Me</h1>
+<p>Feel free to contact me using the information below.</p>
+<div class="grid">
+<div class="tile"><h3>Name</h3><p>Azmira Binti Muhamad Sultan</p></div>
+<div class="tile"><h3>University</h3><p>Universiti Selangor (UNISEL)</p></div>
+<div class="tile"><h3>Programme</h3><p>Bachelor of Software Engineering</p></div>
+<div class="tile"><h3>Email</h3><p><a href="mailto:student@example.com">student@example.com</a></p></div>
+</div>
+<h2>Send Me an Email</h2><p>You can click the email link above to send me a message.</p>
+<p>Thank you for visiting my digital resume website!</p>
+</section></main>
+<footer>© 2026 Azmira Binti Muhamad Sultan | My Digital Resume</footer>
+</body>
+</html>

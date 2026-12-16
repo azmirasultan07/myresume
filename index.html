@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | My Digital Resume</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f8;color:#263445;line-height:1.6}
+header{background:#26384f;padding:20px 5%;color:white}
+.header-inner{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:bold;letter-spacing:1.3px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:9px 12px;border-radius:6px}
+nav a:hover,nav a.active{background:#526b86}
+main{max-width:900px;margin:42px auto;padding:0 20px;min-height:65vh}
+.card{background:white;padding:34px;border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+h1,h2,h3{color:#26384f}
+h1{font-size:2.4rem;margin:6px 0 14px}
+p{color:#5e6c7b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:20px}
+.tile{background:#f0f3f6;padding:18px;border-radius:10px}
+.tag{display:inline-block;background:#e9eef3;padding:7px 12px;margin:5px;border-radius:18px;color:#26384f}
+footer{text-align:center;padding:22px;color:#6c7885;font-size:.9rem}
+.button{display:inline-block;background:#26384f;color:white;text-decoration:none;padding:10px 16px;border-radius:7px}
+.profile{width:170px;height:170px;object-fit:cover;border-radius:50%;border:5px solid #e9eef3}
+@media(max-width:600px){main{margin:25px auto}.card{padding:23px}nav a{padding:8px;font-size:.9rem}h1{font-size:2rem}}
+</style>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+</head>
+    
+<body>
+<header><div class="header-inner">
+<div class="brand">MY DIGITAL RESUME</div>
+<nav aria-label="Main navigation"><a href="index.html" class="active">Home</a><a href="education.html" class="">Education</a><a href="skills.html" class="">Skills</a><a href="projects.html" class="">Projects</a><a href="contact.html" class="">Contact</a></nav>
+</div></header>
+<main><section class="card">
+<p style="color:#9a7954;font-weight:bold;letter-spacing:2px">DIGITAL RESUME</p>
+<div style="text-align:center">
+<img class="profile" src="azmira pic.jpg" alt="Profile picture of Azmira">
+<h1>Hello, I'm Azmira!</h1>
+<p><b>Azmira Binti Muhamad Sultan</b><br>Bachelor of Software Engineering | UNISEL</p>
+</div>
+<p>Welcome to my digital resume. I am a student who enjoys learning new things, improving my abilities and gaining new experiences. I am interested in computers, programming and web development.</p>
+<div class="grid">
+<div class="tile"><h3>Education</h3><p>Explore my education and qualifications.</p><a href="education.html">View Education</a></div>
+<div class="tile"><h3>Skills</h3><p>Discover my technical and personal skills.</p><a href="skills.html">View Skills</a></div>
+<div class="tile"><h3>Projects</h3><p>See some of the coursework projects I have done.</p><a href="projects.html">View Projects</a></div>
+<div class="tile"><h3>Contact</h3><p>Find my contact information.</p><a href="contact.html">Contact Me</a></div>
+</div>
+<h2>My Interests</h2><p>I enjoy reading novels, drawing and learning new things about technology. I also like exploring web design.</p>
+<h2>My Career Aspiration</h2><p>My ambition is to become a software developer. I hope to improve my programming skills and create useful websites and applications.</p>
+<blockquote><i>"Be yourself and never stop growing."</i></blockquote>
+</section></main>
+<footer>© 2026 Azmira Binti Muhamad Sultan | My Digital Resume</footer>
+</body>
+</html>
