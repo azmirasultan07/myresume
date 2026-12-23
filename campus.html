@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus | My Digital Resume</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #26384f;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #526b86;
+        }
+
+        .container {
+            width: 84%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .eyebrow {
+            color: #9a7954;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: #26384f;
+            margin: 8px 0;
+        }
+
+        .description {
+            color: #5e6c7b;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            margin-bottom: 25px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            min-width: 750px;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th {
+            background-color: #26384f;
+            color: white;
+            padding: 14px 10px;
+            font-size: 14px;
+        }
+
+        td {
+            padding: 13px 10px;
+            border: 1px solid #e1e5e9;
+            font-size: 13px;
+        }
+
+        td:first-child {
+            background-color: #f0f3f6;
+            font-weight: bold;
+            color: #26384f;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .lunch {
+            background-color: #f0f3f6;
+            color: #9a7954;
+            font-weight: bold;
+        }
+
+        .free {
+            color: #7b8794;
+            font-style: italic;
+        }
+
+        .note {
+            color: #5e6c7b;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #5e6c7b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px 6%;
+            }
+
+            .container {
+                width: 90%;
+            }
+
+            .card {
+                padding: 15px;
+            }
+            
+/* Life at UNISEL pictures */
+.life-table {
+    width: 100%;
+    min-width: 750px;
+    table-layout: fixed;
+}
+
+.life-table th:first-child {
+    width: 150px;
+}
+
+.life-table th:nth-child(2) {
+    width: 150px;
+}
+
+.life-table th:nth-child(3),
+.life-table th:nth-child(4) {
+    width: 250px;
+}
+
+.place-img {
+    width: 120px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Digital Resume</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="education.html">Education</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="campus.html" class="active">Campus</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <p class="eyebrow">Student Life</p>
+        <h2>My Class Timetable</h2>
+
+        <p class="description">
+            Here is my weekly class timetable. It shows my classes
+            and activities from Monday to Friday.
+        </p>
+
+        
+<section class="card">
+    <div class="table-wrapper">
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>8 - 9 AM</th>
+                <th>9 - 10 AM</th>
+                <th>10 - 11 AM</th>
+                <th>11 AM - 12 PM</th>
+                <th>12 - 1 PM</th>
+                <th>1 - 2 PM</th>
+                <th>2 - 3 PM</th>
+                <th>3 - 4 PM</th>
+                <th>4 - 5 PM</th>
+                <th>5 - 6 PM</th>
+                <th>6 - 7 PM</th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td></td>
+                <td colspan="2">Green Awareness and Sustainability in Community</td>
+                <td></td>
+                <td colspan="2">Programming Methodology</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td colspan="2">Computer Fundamental</td>
+                <td colspan="2">Software Engineering (Lab)</td>
+                <td></td>
+              
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td colspan="2">Introduction to Web Design (Lab)</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td colspan="2">Programming Methodology (Lab)</td>
+                <td colspan="2">Software Engineering</td>
+                <td colspan="2">Introduction to Web Design</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td colspan="2">Principles of Big Data Analytics with Artificial Intelligence</td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td colspan="2">Computer Fundamental (Lab)</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+        </table>
+    </div>
+
+    <p class="note">
+        Note: Class timetable based on the UNISEL timetable.
+    </p>
+</section>
+
+
+<section class="card">
+    <p class="eyebrow">My University Experience</p>
+    <h2>My Life at UNISEL</h2>
+
+    <p class="description">
+        Some of the places I visit during my university life.
+    </p>
+
+    <div class="table-wrapper">
+        <table class="life-table">
+            <tr>
+                <th>Picture</th>
+                <th>Place</th>
+                <th>Description</th>
+                <th>My Experience</th>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/library.jpg" alt="UNISEL Library" class="place-img">
+                </td>
+                <td><strong>UNISEL Library</strong></td>
+                <td>
+                    A place where students can read books,
+                    study and complete their assignments.
+                </td>
+                <td>
+                    I can focus on my studies and find
+                    information for my assignments.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/heandshe.jpg" alt="He and She Cafe" class="place-img">
+                </td>
+                <td><strong>He & She Cafe</strong></td>
+                <td>
+                    A cafe where students can enjoy food
+                    and drinks.
+                </td>
+                <td>
+                    A nice place to eat, relax and spend
+                    time with my friends.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <img src="images/campus.jpg" alt="UNISEL Campus" class="place-img">
+                </td>
+                <td><strong>UNISEL Campus</strong></td>
+                <td>
+                    The campus has classrooms, facilities
+                    and different areas for students.
+                </td>
+                <td>
+                    I spend most of my university days
+                    attending classes and meeting friends.
+                </td>
+            </tr>
+            <tr>
+    <td>
+        <img src="images/surau.jpg" alt="UNISEL Surau" class="place-img">
+    </td>
+    <td><strong>Surau</strong></td>
+    <td>
+        A prayer area where Muslim students can perform
+        their daily prayers and spend time in a peaceful environment.
+    </td>
+    <td>
+        It provides a comfortable and quiet place for me
+        to pray and take a break from my daily activities.
+    </td>
+</tr>
+        </table>
+    </div>
+</section>
+
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Digital Resume. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
